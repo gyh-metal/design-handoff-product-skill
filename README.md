@@ -19,23 +19,23 @@ This skill is Markdown-only and has no OS-specific scripts, shell assumptions, b
 ## Install From GitHub
 
 ```bash
-npx skills add https://github.com/YOUR_GITHUB_USERNAME/design-handoff-product-skill --skill design-handoff-product --agent codex -g --copy -y
+npx skills add https://github.com/gyh-metal/design-handoff-product-skill --skill design-handoff-product --agent codex -g --copy -y
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username after publishing the repository.
+This installs the published repository under the `gyh-metal` GitHub account.
 
 ### Windows PowerShell note
 
 If PowerShell blocks `npx.ps1`, run the same command through `cmd`:
 
 ```bat
-cmd /c npx skills add https://github.com/YOUR_GITHUB_USERNAME/design-handoff-product-skill --skill design-handoff-product --agent codex -g --copy -y
+cmd /c npx skills add https://github.com/gyh-metal/design-handoff-product-skill --skill design-handoff-product --agent codex -g --copy -y
 ```
 
 ### Install for multiple agents
 
 ```bash
-npx skills add https://github.com/YOUR_GITHUB_USERNAME/design-handoff-product-skill --skill design-handoff-product --agent '*' -g --copy -y
+npx skills add https://github.com/gyh-metal/design-handoff-product-skill --skill design-handoff-product --agent '*' -g --copy -y
 ```
 
 ## Local Install And Test
@@ -91,7 +91,7 @@ Before publishing this repository:
 3. Run `skills list` and confirm `design-handoff-product` appears.
 4. Run `skills use` and confirm the generated prompt includes the full `SKILL.md`.
 5. Confirm `.agents/`, `skills-lock.json`, `.env`, and local test artifacts are not committed.
-6. Add a real GitHub username to the install command after creating the repository.
+6. Confirm the install command points to the published GitHub repository.
 
 ## Suggested Repository Settings
 
