@@ -93,6 +93,14 @@ Before publishing this repository:
 5. Confirm `.agents/`, `skills-lock.json`, `.env`, and local test artifacts are not committed.
 6. Add a real GitHub username to the install command after creating the repository.
 
+## Suggested Repository Settings
+
+1. Repository name: `design-handoff-product-skill`
+2. Visibility: public if you want distribution, private if you are still testing.
+3. Default branch: `main`
+4. Topics: `codex`, `skills`, `figma`, `frontend`, `web-design`, `deployment`, `ai-workflow`
+5. Description: `A Codex skill wrapper for design review, Figma handoff, frontend implementation, QA, and deployment.`
+
 ## Monetization Ideas
 
 This repository does not generate income by GitHub traffic alone. GitHub does not pay for views or stars. Practical monetization paths are:
